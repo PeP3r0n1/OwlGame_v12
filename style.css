@@ -1,0 +1,25 @@
+body {
+    display: flex; 
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: flex-start;
+
+    height: 20vh;
+    background-color: rgb(25, 48, 70);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+h1 {
+    margin-bottom: 2px;
+    color: rgb(255, 255, 255);
+}
+
+
+canvas {
+    background-color: aliceblue;
+    border: 7px;
+}
